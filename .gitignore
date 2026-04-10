@@ -1,0 +1,25 @@
+# User data (created by setup)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime
+*.log
+*.bak
+*.backup
+.env
